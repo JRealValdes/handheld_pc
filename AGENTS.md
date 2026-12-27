@@ -10,6 +10,7 @@ This repository stores **tools and fixes** for handheld PCs (Steam Deck, Lenovo 
    - a runnable script or clear manual steps
    - `KNOWLEDGE.md` — durable context (root cause, verification, anti-patterns)
 4. Keep system changes minimal. SteamOS already manages InputPlumber targets via `steamos-manager` for Legion Go (`deck-uhid`).
+5. Game dumps and recomps on this Legion Go 2: read [`docs/legion-go2-recomps.md`](docs/legion-go2-recomps.md). If the user is building inFamous 2, follow `.cursor/skills/infamous2-recomp-steam/SKILL.md`. Zelda stays in its own workspace and the personal skill `longshot-recomp-steam`.
 
 ## When the user reports a regression
 

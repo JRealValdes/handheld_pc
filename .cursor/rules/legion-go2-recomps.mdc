@@ -1,0 +1,21 @@
+---
+description: When the user is building a Legion Go 2 recomp, turn the screen off, wait, then finish post-build steps.
+alwaysApply: true
+---
+
+# Legion Go 2 recomps
+
+Read `docs/legion-go2-recomps.md` first.
+
+If the user says they are building Zelda, or asks you to do your part after a Zelda build, follow the personal skill `longshot-recomp-steam`. That game is managed in its own workspace.
+
+If the user says they are building inFamous 2, or asks you to do your part after that build, follow the project skill `infamous2-recomp-steam`.
+
+## While any of these builds runs
+
+- Turn the screen off with DPMS. Do not suspend, sleep, or lock the session.
+- Wait until the build finishes. Do not start a second build.
+- For inFamous 2, wait through the shader-prepare step. Done is `inf2 status`, not a missing `launcher-built-with.txt`.
+- Turn the screen back on only when the post-build steps are done. If a step fails, turn the screen on and say what blocked it.
+
+Never delete original dumps on the SD card.

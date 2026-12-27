@@ -28,7 +28,8 @@ handheld_pc/
 │   └── steam-deck/
 │       └── fixes/            # (future)
 └── docs/
-    └── conventions.md
+    ├── conventions.md
+    └── legion-go2-recomps.md
 ```
 
 ## Quick start (Legion Go 2 gyro)

@@ -10,6 +10,8 @@ SteamOS handheld (DMI product `{83N0,83N1}`). Input stack: **InputPlumber** + **
 | [suspend-wake](fixes/suspend-wake/) | Open: s2idle stuck — optional settle; dumps only with `--debug` |
 | [resume-gamepad](fixes/resume-gamepad/) | Open: after resume the game loses the pad; Legion button / Steam OS still work |
 
+Game dumps and recomps (Zelda, inFamous 2): [`docs/legion-go2-recomps.md`](../../docs/legion-go2-recomps.md).
+
 ## Official stack notes
 
 - Package: `inputplumber` → `/usr/bin/inputplumber`
