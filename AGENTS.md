@@ -4,7 +4,8 @@ This repository stores **tools and fixes** for handheld PCs (Steam Deck, Lenovo 
 
 ## How to work here
 
-1. Identify the **device** (`devices/legion-go-2`, `devices/ps5-ubuntu`, `devices/steam-deck`, …).
+1. Identify the **device** from the live machine (`devices/legion-go-2`, `devices/ps5-cachyos`, `devices/ps5-ubuntu`, `devices/steam-deck`, …).
+   PS5 + CachyOS work goes in `devices/ps5-cachyos/`. `devices/ps5-ubuntu/` is the Ubuntu-era archive.
 2. Prefer extending an existing fix folder over creating ad-hoc scripts in `$HOME/Downloads`.
 3. Every fix folder should contain at least:
    - a runnable script or clear manual steps
@@ -38,4 +39,4 @@ devices/<device>/fixes/<short-name>/
   fix-....sh         # optional automation
 ```
 
-Update the device `README.md` index and the root `README.md` table if needed.
+PS5 + CachyOS work goes under `devices/ps5-cachyos/`. Update the device `README.md` index and the root `README.md` table if needed.

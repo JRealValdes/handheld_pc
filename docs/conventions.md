@@ -12,7 +12,8 @@ Each fix under `devices/<device>/fixes/<name>/` should be self-contained:
 
 ## Naming
 
-- Device folders: `legion-go-2`, `steam-deck` (kebab-case).
+- Device folders: `legion-go-2`, `ps5-cachyos`, `steam-deck` (kebab-case).
+- `ps5-ubuntu` is the Ubuntu-era PS5 archive. New PS5 files go in `ps5-cachyos`.
 - Fix folders: short symptom or mechanism (`gyroscope-imu-udev`).
 - Scripts: `fix-<device>-<topic>.sh`.
 

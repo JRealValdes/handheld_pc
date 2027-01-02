@@ -1,5 +1,7 @@
 # Fix: DualSense Bluetooth disconnect on game launch
 
+Confirmed on **PS5 + Ubuntu** (2026-10-26). Live CachyOS work belongs in `devices/ps5-cachyos/`. Re-test this symptom on CachyOS before applying the workaround as current.
+
 ## Symptom
 
 DualSense pairs and works over Bluetooth. Steam detects it as DualSense. Shortly after opening a game (observed: **Marvel Rivals**), the controller disconnects by itself.

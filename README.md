@@ -7,7 +7,8 @@ Tools and fixes for personal handheld PCs running SteamOS / Linux gaming stacks.
 | Device | Folder | Status |
 |--------|--------|--------|
 | Lenovo Legion Go 2 | [`devices/legion-go-2/`](devices/legion-go-2/) | Active |
-| PS5 + Ubuntu | [`devices/ps5-ubuntu/`](devices/ps5-ubuntu/) | Active (DualSense BT workaround) |
+| PS5 + CachyOS | [`devices/ps5-cachyos/`](devices/ps5-cachyos/) | Active |
+| PS5 + Ubuntu | [`devices/ps5-ubuntu/`](devices/ps5-ubuntu/) | Archive (DualSense BT workaround) |
 | Valve Steam Deck | [`devices/steam-deck/`](devices/steam-deck/) | Placeholder |
 
 ## Layout
@@ -22,6 +23,8 @@ handheld_pc/
 │   │       ├── gyroscope-imu-udev/
 │   │       ├── suspend-wake/
 │   │       └── resume-gamepad/
+│   ├── ps5-cachyos/
+│   │   └── fixes/            # (CachyOS; none confirmed yet)
 │   ├── ps5-ubuntu/
 │   │   └── fixes/
 │   │       └── dualsense-bt-disconnect/
